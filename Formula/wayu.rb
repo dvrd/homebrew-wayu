@@ -1,7 +1,7 @@
 class Wayu < Formula
   desc "Shell configuration management CLI — PATH, aliases, env vars, plugins"
   homepage "https://github.com/dvrd/wayu"
-  version "10.0.0"
+  version "11.0.0"
   license "MIT"
 
   # Prebuilt binaries: macOS arm64 + x86_64 (15.0 and later),
@@ -10,23 +10,23 @@ class Wayu < Formula
     depends_on macos: :sequoia
 
     on_arm do
-      url "https://github.com/dvrd/wayu/releases/download/v10.0.0/wayu-macos-arm64.tar.gz"
-      sha256 "cdda46a4b34ccc631bb5a1395539885c0ce3c91248fbaf3dcd04bd02f01222c7"
+      url "https://github.com/dvrd/wayu/releases/download/v11.0.0/wayu-macos-arm64.tar.gz"
+      sha256 "9dcb3f822dbcdf0a8345ad706c547b230443f8b6b0d9fa107667153768aacf6b"
     end
     on_intel do
-      url "https://github.com/dvrd/wayu/releases/download/v10.0.0/wayu-macos-amd64.tar.gz"
-      sha256 "e56da6b89015ae81a5038350ac5ba1aca89b6e7ecc68af0f2d5b223ee70d1843"
+      url "https://github.com/dvrd/wayu/releases/download/v11.0.0/wayu-macos-amd64.tar.gz"
+      sha256 "6cc1950f8154f370dc81ecb1d27a32e5291b18f10db3b498556da633af45e0e6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dvrd/wayu/releases/download/v10.0.0/wayu-linux-arm64.tar.gz"
-      sha256 "4bfa5d54f9366dc739196e514f8882c5f791040625e7f73cab012c2dce44e19b"
+      url "https://github.com/dvrd/wayu/releases/download/v11.0.0/wayu-linux-arm64.tar.gz"
+      sha256 "df7520d0629baa6999ed69fa7ae38140d12fcbc4ae0f6103b73a0e7537dc9333"
     end
     on_intel do
-      url "https://github.com/dvrd/wayu/releases/download/v10.0.0/wayu-linux-amd64.tar.gz"
-      sha256 "f14ba106409c14d683a396769c185534b4d764a5a858af12e08d838d15295ed7"
+      url "https://github.com/dvrd/wayu/releases/download/v11.0.0/wayu-linux-amd64.tar.gz"
+      sha256 "35927ad7dab1560e859d02e3f70b67881746a6b1332f809da24f658e5643cd02"
     end
   end
 
